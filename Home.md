@@ -1,0 +1,1 @@
+<a href="itms-services://?action=download-manifest&url=https://git.oschina.net/lanpishu1984/app/raw/master/test.plist" >add</a>
